@@ -1,0 +1,9 @@
+node_modules/
+out/
+output/
+*.log
+.DS_Store
+transcripts.tar.gz
+*.tar.gz
+# local test output only; the entry image itself is committed
+out/entry.png
